@@ -1,6 +1,6 @@
 Welcome to the plugin.video.youtube wiki!
 
-### Difference between the official vs unofficial versions
+### Difference between the official and unofficial versions
 > The unofficial version includes features that are not supported on Kodi's official add-on repository.
 
 The unofficial version currently includes; 
