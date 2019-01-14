@@ -1,5 +1,8 @@
 Welcome to the plugin.video.youtube wiki!
 
+### Official Kodi Wiki
+https://kodi.wiki/view/Add-on:YouTube
+
 ### Difference between the official and unofficial versions
 > The unofficial version includes features that are not supported on Kodi's official add-on repository.
 
