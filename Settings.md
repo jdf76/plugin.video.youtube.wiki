@@ -46,6 +46,9 @@ Show or hide folders on the main menu
 ### Use YouTube website urls
 ## Show channel name in description
 ## Use playback history (watched, resume tracking)
+## Override view **
+## View: Default **
+## View: Episodes **
 ## Cache size (MB)
 ## Enable setup-wizard
 ## Location
