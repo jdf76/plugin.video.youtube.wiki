@@ -1,7 +1,7 @@
 ## Stable Versions
 
 **Official** ([HOW-TO: Install](https://kodi.wiki/view/HOW-TO:Install_add-ons))
-> Available from Kodi's official add-on repository.
+- Available from Kodi's official add-on repository.
 
 **Unofficial** ([HOW-TO: Install](https://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files)) ([FAQ](https://github.com/jdf76/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions))
 - [Repository](https://github.com/jdf76/repository/tree/master/unofficial/zips/repository.yt.unofficial)
