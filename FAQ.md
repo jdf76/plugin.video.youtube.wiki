@@ -1,4 +1,4 @@
-### FAQ on the Kodi Forum
+### FAQ on the Kodi forum
 > Thanks to jmh2002
 
 https://forum.kodi.tv/showthread.php?tid=325740&pid=2681560#pid2681560
