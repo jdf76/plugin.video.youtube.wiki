@@ -30,10 +30,10 @@ https://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files
 
 **Repository zip files** 
 > These repositories are for alpha and beta releases
-- [Official Version](https://github.com/jdf76/repository/tree/master/testing/official/zips/repository.yt.testing_official)
-- [Unofficial Version](https://github.com/jdf76/repository/tree/master/testing/unofficial/zips/repository.yt.testing_unofficial)
+- [Official version](https://github.com/jdf76/repository/tree/master/testing/official/zips/repository.yt.testing_official)
+- [Unofficial version](https://github.com/jdf76/repository/tree/master/testing/unofficial/zips/repository.yt.testing_unofficial)
 
 **Add-on zip files** 
 > Alpha and beta releases
-- [Official Version](https://github.com/jdf76/repository/tree/master/testing/official/zips/plugin.video.youtube)
-- [Unofficial Version](https://github.com/jdf76/repository/tree/master/testing/unofficial/zips/plugin.video.youtube)
+- [Official version](https://github.com/jdf76/repository/tree/master/testing/official/zips/plugin.video.youtube)
+- [Unofficial version](https://github.com/jdf76/repository/tree/master/testing/unofficial/zips/plugin.video.youtube)
