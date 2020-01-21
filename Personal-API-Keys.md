@@ -1,0 +1,46 @@
+This page outlines how to create your own set of API keys for use with the YouTube add-on.
+
+1. Sign in at https://console.developers.google.com/
+
+<a href="https://imgur.com/gaZGAu0"><img src="https://i.imgur.com/gaZGAu0.png" /></a>
+<a href="https://imgur.com/BU2Z0L1"><img src="https://i.imgur.com/BU2Z0L1.png" /></a>
+<a href="https://imgur.com/fwJr8i7"><img src="https://i.imgur.com/fwJr8i7.png" /></a>
+<a href="https://imgur.com/5uQA6GA"><img src="https://i.imgur.com/5uQA6GA.png" /></a>
+<a href="https://imgur.com/6WiholK"><img src="https://i.imgur.com/6WiholK.png" /></a>
+<a href="https://imgur.com/neaCIZi"><img src="https://i.imgur.com/neaCIZi.png" /></a>
+<a href="https://imgur.com/ThPrhPb"><img src="https://i.imgur.com/ThPrhPb.png" /></a>
+<a href="https://imgur.com/yNtV4DJ"><img src="https://i.imgur.com/yNtV4DJ.png" /></a>
+<a href="https://imgur.com/NqxdkN3"><img src="https://i.imgur.com/NqxdkN3.png" /></a>
+<a href="https://imgur.com/0jPCodP"><img src="https://i.imgur.com/0jPCodP.png" /></a>
+<a href="https://imgur.com/tbZEUK6"><img src="https://i.imgur.com/tbZEUK6.png" /></a>
+<a href="https://imgur.com/z4vVuvz"><img src="https://i.imgur.com/z4vVuvz.png" /></a>
+<a href="https://imgur.com/e6Qfo6H"><img src="https://i.imgur.com/e6Qfo6H.png" /></a>
+<a href="https://imgur.com/ou0EDko"><img src="https://i.imgur.com/ou0EDko.png" /></a>
+<a href="https://imgur.com/opRKqbh"><img src="https://i.imgur.com/opRKqbh.png" /></a>
+<a href="https://imgur.com/5ykH6QY"><img src="https://i.imgur.com/5ykH6QY.png" /></a>
+<a href="https://imgur.com/F5sUojz"><img src="https://i.imgur.com/F5sUojz.png" /></a>
+
+***
+
+The final step is to add your keys to the YouTube add-on, this can be done a few ways.
+
+1. Enter the keys in the YouTube add-on `Settings - API` section.
+
+2. Enable the api configuration page, to enable this go to the `Settings - API` and enable `Enable API configuration page`<br/><br/>
+You should then be able to update your keys by visiting `http://<IP of Kodi device>:<port>/api`<br/>
+The port used is `Settings - HTTP Server - Port` which by default is `50152`<br/><br/>
+You can bookmark the results page for quick updates in the future. Be sure to disable this feature after use.
+
+3. Manually edit [userdata](https://kodi.wiki/view/Userdata)/addon_data/plugin.video.youtube/api_keys.json
+```
+{
+    "keys": {
+        "developer": {}, 
+        "personal": {
+            "api_key": "<API KEY HERE>", 
+            "client_id": "<CLIENT ID HERE>", 
+            "client_secret": "<CLIENT SECRET HERE>"
+        }
+    }
+}
+```
