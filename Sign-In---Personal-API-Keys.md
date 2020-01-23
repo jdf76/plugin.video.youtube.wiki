@@ -1,3 +1,5 @@
+## API Key Creation
+
 This page outlines how to create your own set of API keys for use with the YouTube add-on.
 
 1. Sign in at https://console.developers.google.com/
@@ -20,7 +22,7 @@ This page outlines how to create your own set of API keys for use with the YouTu
 <a href="https://imgur.com/5ykH6QY"><img src="https://i.imgur.com/5ykH6QY.png" /></a>
 <a href="https://imgur.com/F5sUojz"><img src="https://i.imgur.com/F5sUojz.png" /></a>
 
-***
+## Configure the Add-on
 
 The final step is to add your keys to the YouTube add-on, this can be done a few ways.
 
@@ -45,7 +47,7 @@ You can bookmark the results page for quick updates in the future. Be sure to di
 }
 ```
 
-***
+## Sign In
 
 During the add-on Sign in process you'll be asked to `Connect a device` twice.
 
