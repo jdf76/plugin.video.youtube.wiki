@@ -44,3 +44,15 @@ You can bookmark the results page for quick updates in the future. Be sure to di
     }
 }
 ```
+
+***
+
+During the add-on Sign in process you'll be asked to `Connect a device` twice.
+
+The second time you `Connect a device`, you will be prompted with:
+```
+This app isn't verified
+This app hasn't been verified by Google yet. Only proceed if you know and trust the developer.
+```
+
+From there clicking `Advanced` and `Go to <your project name> (unsafe)` allows you to complete the process.
