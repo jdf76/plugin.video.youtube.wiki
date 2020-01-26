@@ -24,16 +24,19 @@ This page outlines how to create your own set of API keys for use with the YouTu
 
 ## Configure the Add-on
 
-The final step is to add your keys to the YouTube add-on, this can be done a few ways.
+The final step is to add your keys to the YouTube add-on, this can be done using one of the following methods.
 
-1. Enter the keys in the YouTube add-on `Settings - API` section.
+##### Method 1
+Enter the keys in the YouTube add-on `Settings - API` section.
 
-2. Enable the api configuration page, to enable this go to the `Settings - API` and enable `Enable API configuration page`<br/><br/>
+##### Method 2
+Enable the api configuration page, to enable this go to the `Settings - API` and enable `Enable API configuration page`<br/><br/>
 You should then be able to update your keys by visiting `http://<IP of Kodi device>:<port>/api`<br/>
 The port used is `Settings - HTTP Server - Port` which by default is `50152`<br/><br/>
 You can bookmark the results page for quick updates in the future. Be sure to disable this feature after use.
 
-3. Manually edit [userdata](https://kodi.wiki/view/Userdata)/addon_data/plugin.video.youtube/api_keys.json
+##### Method 3
+Manually edit [userdata](https://kodi.wiki/view/Userdata)/addon_data/plugin.video.youtube/api_keys.json
 ```
 {
     "keys": {
