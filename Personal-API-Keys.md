@@ -50,6 +50,8 @@ Manually edit [userdata](https://kodi.wiki/view/Userdata)/addon_data/plugin.vide
 }
 ```
 
+## Restart Kodi
+
 ## Sign In
 
 During the add-on Sign in process you'll be asked to `Connect a device` twice.
