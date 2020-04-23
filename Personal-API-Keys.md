@@ -82,3 +82,7 @@ This app hasn't been verified by Google yet. Only proceed if you know and trust 
 ```
 
 From there clicking `Advanced` and `Go to <your project name> (unsafe)` allows you to complete the process.
+
+**Note:** <br/>
+If you are unable to complete this, you may also need to enable "Less secure app access" which is disabled by default. <br/>
+Once logged into your Google account, visit https://myaccount.google.com/lesssecureapps
