@@ -54,7 +54,8 @@ Configure the add-on:
 
 Shutdown Kodi
 
-Manually edit [userdata](https://kodi.wiki/view/Userdata)/addon_data/plugin.video.youtube/api_keys.json
+Manually edit [userdata](https://kodi.wiki/view/Userdata)/addon_data/plugin.video.youtube/api_keys.json<br />
+**Note:** With this method you'll need to remove `.apps.googleusercontent.com` from your Client ID
 
 ```
 {
