@@ -4,23 +4,8 @@ This page outlines how to create your own set of API keys for use with the YouTu
 
 1. Sign in at https://console.developers.google.com/
 
-<a href="https://imgur.com/gaZGAu0"><img src="https://i.imgur.com/gaZGAu0.png" /></a>
-<a href="https://imgur.com/BU2Z0L1"><img src="https://i.imgur.com/BU2Z0L1.png" /></a>
-<a href="https://imgur.com/fwJr8i7"><img src="https://i.imgur.com/fwJr8i7.png" /></a>
-<a href="https://imgur.com/5uQA6GA"><img src="https://i.imgur.com/5uQA6GA.png" /></a>
-<a href="https://imgur.com/6WiholK"><img src="https://i.imgur.com/6WiholK.png" /></a>
-<a href="https://imgur.com/neaCIZi"><img src="https://i.imgur.com/neaCIZi.png" /></a>
-<a href="https://imgur.com/ThPrhPb"><img src="https://i.imgur.com/ThPrhPb.png" /></a>
-<a href="https://imgur.com/yNtV4DJ"><img src="https://i.imgur.com/yNtV4DJ.png" /></a>
-<a href="https://imgur.com/NqxdkN3"><img src="https://i.imgur.com/NqxdkN3.png" /></a>
-<a href="https://imgur.com/0jPCodP"><img src="https://i.imgur.com/0jPCodP.png" /></a>
-<a href="https://imgur.com/tbZEUK6"><img src="https://i.imgur.com/tbZEUK6.png" /></a>
-<a href="https://imgur.com/z4vVuvz"><img src="https://i.imgur.com/z4vVuvz.png" /></a>
-<a href="https://imgur.com/e6Qfo6H"><img src="https://i.imgur.com/e6Qfo6H.png" /></a>
-<a href="https://imgur.com/ou0EDko"><img src="https://i.imgur.com/ou0EDko.png" /></a>
-<a href="https://imgur.com/opRKqbh"><img src="https://i.imgur.com/opRKqbh.png" /></a>
-<a href="https://imgur.com/5ykH6QY"><img src="https://i.imgur.com/5ykH6QY.png" /></a>
-<a href="https://imgur.com/F5sUojz"><img src="https://i.imgur.com/F5sUojz.png" /></a>
+2. 
+[![Add-on API Configuration](https://i.ytimg.com/vi/4iFaY8IpTeI/hqdefault.jpg)](https://www.youtube.com/embed/4iFaY8IpTeI/ "Add-on API Configuration")
 
 ## Configure the Add-on
 
